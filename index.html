@@ -3,63 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BKreative Daily Briefing – 1 December 2026</title>
+<title>BKreative Daily Briefing · 2 Dec 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Jost:wght@400;500&family=Kalnia:wght@600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --coral: #f17166; --coral-dark: #b8453b;
-    --yellow: #ffd217; --yellow-dark: #8a6d00;
-    --lavender: #e7d7ff; --lavender-dark: #5b3fa0;
-    --sky: #c5ecff; --sky-dark: #1a6f94;
-    --pink: #ffd5e3; --pink-dark: #a13c5c;
-    --cream: #feffd5; --cream-dark: #6b6600;
-    --ink: #3a2c28;
+  :root{
+    --coral:#f17166; --coral-dark:#b8453b;
+    --yellow:#ffd217; --yellow-dark:#8a6d00;
+    --lavender:#e7d7ff; --lavender-dark:#5b3fa0;
+    --sky:#c5ecff; --sky-dark:#1a6f94;
+    --pink:#ffd5e3; --pink-dark:#a13c5c;
+    --cream:#feffd5; --cream-dark:#6b6600;
+    --ink:#3a2c28;
   }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: 'Jost', sans-serif; font-weight: 400; color: var(--ink);
-    background: linear-gradient(160deg, var(--cream) 0%, var(--lavender) 50%, var(--sky) 100%);
-    background-attachment: fixed; min-height: 100vh; padding: 32px 16px; line-height: 1.5;
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:'Jost',sans-serif;font-weight:400;color:var(--ink);line-height:1.5;
+    background:linear-gradient(160deg,var(--cream) 0%,var(--lavender) 50%,var(--sky) 100%);
+    background-attachment:fixed;min-height:100vh;padding:32px 16px;
   }
-  .page { max-width: 760px; margin: 0 auto; }
-  .header { text-align: center; margin-bottom: 28px; }
-  .brand { font-family: 'Baloo 2', cursive; font-weight: 800; font-size: 56px; letter-spacing: 2px; line-height: 1; color: var(--coral); }
-  .brand .k { color: var(--yellow); }
-  .tagline { font-family: 'Kalnia', serif; font-weight: 600; font-size: 22px; margin-top: 6px; }
-  .subtitle { font-size: 14px; opacity: .75; margin-top: 4px; }
-  .date-pill { display: inline-block; margin-top: 14px; background: #fff; border-radius: 999px; padding: 8px 20px; font-weight: 500; font-size: 14px; box-shadow: 0 2px 10px rgba(58,44,40,.08); }
-  .section { border-radius: 18px; padding: 22px 24px; margin-bottom: 18px; box-shadow: 0 4px 18px rgba(58,44,40,.06); }
-  .bg-coral { background: var(--coral); color: #fff; }
-  .bg-yellow { background: var(--yellow); }
-  .bg-lavender { background: var(--lavender); }
-  .bg-sky { background: var(--sky); }
-  .bg-pink { background: var(--pink); }
-  .bg-cream { background: var(--cream); }
-  .section-title { font-family: 'Kalnia', serif; font-weight: 600; font-size: 21px; display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
-  .badge { width: 36px; height: 36px; border-radius: 50%; background: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
-  .bg-yellow .section-title { color: var(--yellow-dark); }
-  .bg-lavender .section-title { color: var(--lavender-dark); }
-  .bg-sky .section-title { color: var(--sky-dark); }
-  .bg-pink .section-title { color: var(--pink-dark); }
-  .bg-cream .section-title { color: var(--cream-dark); }
-  h4 { font-family: 'Kalnia', serif; font-weight: 600; font-size: 15px; margin: 14px 0 4px; }
-  ul.items { list-style: none; }
-  ul.items li { padding: 9px 0; border-bottom: 1px dashed rgba(58,44,40,.25); font-size: 15px; }
-  .bg-coral ul.items li { border-bottom-color: rgba(255,255,255,.45); }
-  ul.items li:last-child { border-bottom: none; }
-  ul.items li b { font-weight: 500; }
-  a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-  .src { font-size: 12px; opacity: .75; }
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  .placeholder-box { background: rgba(255,255,255,.55); border: 2px dashed rgba(58,44,40,.25); border-radius: 14px; padding: 14px 16px; font-size: 14px; }
-  .bg-coral .placeholder-box { background: rgba(255,255,255,.18); border-color: rgba(255,255,255,.55); }
-  .shoot-card { background: rgba(255,255,255,.18); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
-  .shoot-card .time { font-weight: 500; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; opacity: .9; }
-  .shoot-card .name { font-family: 'Kalnia', serif; font-weight: 600; font-size: 20px; }
-  .footer { text-align: center; margin-top: 26px; font-family: 'Kalnia', serif; font-weight: 600; font-size: 16px; color: var(--coral-dark); }
-  @media (max-width: 600px) { .grid-2 { grid-template-columns: 1fr; } .brand { font-size: 44px; } .section { padding: 18px 16px; } }
+  .page{max-width:760px;margin:0 auto}
+  .header{text-align:center;margin-bottom:28px}
+  .brand{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:56px;letter-spacing:2px;line-height:1;color:var(--coral)}
+  .brand .k{color:var(--yellow)}
+  .tagline{font-family:'Kalnia',serif;font-weight:600;font-size:22px;margin-top:6px}
+  .subtitle{font-size:14px;opacity:.75;margin-top:4px}
+  .date-pill{display:inline-block;margin-top:14px;background:var(--ink);color:#fff;font-weight:500;font-size:14px;padding:7px 18px;border-radius:999px}
+  .section{border-radius:18px;padding:22px 24px;margin-bottom:18px;box-shadow:0 4px 14px rgba(58,44,40,.08)}
+  .bg-coral{background:var(--coral);color:#fff}
+  .bg-yellow{background:var(--yellow)}
+  .bg-lavender{background:var(--lavender)}
+  .bg-sky{background:var(--sky)}
+  .bg-pink{background:var(--pink)}
+  .bg-cream{background:var(--cream)}
+  .section-title{font-family:'Kalnia',serif;font-weight:600;font-size:21px;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+  .badge{width:36px;height:36px;border-radius:50%;background:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+  .bg-yellow .section-title{color:var(--yellow-dark)}
+  .bg-lavender .section-title{color:var(--lavender-dark)}
+  .bg-sky .section-title{color:var(--sky-dark)}
+  .bg-pink .section-title{color:var(--pink-dark)}
+  .bg-cream .section-title{color:var(--cream-dark)}
+  ul.items{list-style:none}
+  ul.items li{padding:9px 0;border-bottom:1.5px dashed rgba(58,44,40,.22);font-size:15px}
+  .bg-coral ul.items li{border-bottom-color:rgba(255,255,255,.45)}
+  ul.items li:last-child{border-bottom:none}
+  ul.items li b{font-weight:500}
+  a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+  .src{font-size:12px;opacity:.75;margin-top:10px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .grid-2 h4{font-family:'Kalnia',serif;font-weight:600;font-size:16px;margin-bottom:4px}
+  .placeholder-box{border:2px dashed rgba(58,44,40,.3);border-radius:12px;padding:14px;text-align:center;font-size:14px;opacity:.85}
+  .bg-coral .placeholder-box{border-color:rgba(255,255,255,.6)}
+  .footer{text-align:center;font-family:'Kalnia',serif;font-weight:600;font-size:16px;margin-top:26px;color:var(--coral-dark)}
+  @media (max-width:600px){.grid-2{grid-template-columns:1fr}.brand{font-size:44px}}
 </style>
 </head>
 <body>
@@ -68,146 +65,113 @@
   <div class="header">
     <div class="brand">B<span class="k">K</span>REATIVE</div>
     <div class="tagline">Team Daily Briefing</div>
-    <div class="subtitle">Shoots, trends &amp; news to start the day</div>
-    <div class="date-pill">Tuesday, 1 December 2026 · 9:00 AM MYT</div>
+    <div class="subtitle">Shoots · trends · platform news · dates to prep</div>
+    <div class="date-pill">Wednesday, 2 December 2026 · 9:00 AM MYT</div>
   </div>
 
-  <!-- SHOOTS -->
   <div class="section bg-coral">
-    <div class="section-title"><span class="badge">🎬</span>Today's Shoots</div>
-    <div class="shoot-card">
-      <div class="time">12:00 PM – 3:00 PM</div>
-      <div class="name">IKATZ @ Haidilao Hot Pot</div>
-      <ul class="items">
-        <li><b>Location:</b> G-2, Bangsar Village, Jalan Telawi 2, Bangsar, 59100 KL. Note from the invite: <b>"Location is behind HDL"</b></li>
-        <li><b>Crew/guests:</b> Brenda Lye, Eva Loh, Puteri Nur Ain Aziz, Raja Sofea Qistina</li>
-      </ul>
-    </div>
+    <div class="section-title"><span class="badge">📸</span>Today's Shoots</div>
     <ul class="items">
-      <li><b>Team note:</b> Faith is on leave until 3 Dec. Plan cover for her tasks.</li>
+      <li><b>11:00 AM – 12:00 PM · Tazte × Chill Up Coffee</b> — on location at Chill Up Coffee. Brenda attending (no other guests or description listed in the invite).</li>
+      <li><b>Team note:</b> Faith is on leave until 3 Dec — plan coverage accordingly.</li>
+      <li><b>Rain backup:</b> Selangor had flash floods yesterday evening — pack a covered/indoor shot list and leave buffer time for traffic.</li>
     </ul>
   </div>
 
-  <!-- TRENDJACK -->
   <div class="section bg-yellow">
-    <div class="section-title"><span class="badge">⚡</span>Trendjack Opportunities</div>
+    <div class="section-title"><span class="badge">🔥</span>Trendjack Opportunities</div>
     <ul class="items">
-      <li><b>"My Moon My Man" soft launch</b> (Finneas / niki cover, at peak): hint at something (a hand, a dish, a bottle), then reveal it on the chorus. Good for new menu items and product drops.</li>
-      <li><b>"You paid me no mind" (#8thavenue)</b>: someone walks straight past the new holiday drink or display. An easy café or retail skit.</li>
-      <li><b>Same Spot, Years Apart</b> (Pink Floyd "Time"): recreate an opening-day photo in the same spot. Works for long-running F&amp;B and gym clients.</li>
-      <li><b>Tsundere "camera shy"</b>: a pet acts grumpy, then gives in. Great for any client with a shop cat or dog.</li>
-      <li><b>Mariah season is here.</b> "All I Want for Christmas Is You" has 16.4M+ videos, and gift-guide videos are already rolling.</li>
-      <li><b>Dune brand collabs are heating up</b> ahead of the 18 Dec release (KFC's "12th spice", CeraVe as "Official Moisturizer of Arrakis"). Watch for a fun local riff.</li>
-      <li><b>Business-account audio check:</b> filter by "Approved for Business Use" in TikTok Creative Center before you build on a sound.</li>
+      <li><b>Mariah's "It's Time"</b> — TikTok says "All I Want For Christmas" has inspired 100M+ videos. Café/F&B clients: festive menu or drink "reveal" on the cut (check commercial audio rights).</li>
+      <li><b>Kung Fu Fighting bottle stack</b> — team takes turns stacking products with a kung fu pose. Perfect for cans, jars, coffee cups.</li>
+      <li><b>"A random day in…" year recap</b> — one clip per month, Jan to Dec. Easy client year-in-review from existing BTS footage.</li>
+      <li><b>"Go, Go, Go"</b> — frantic lip-sync for urgent moments: <b>12.12 sales</b>, limited menu drops, "your order's being called."</li>
+      <li><b>"Housewife" work reveal</b> — Tate McRae audio over staff doing their craft (barista pour, stylist finishing, baker decorating).</li>
+      <li><b>#pinkchristmas / #diychristmas</b> — TikTok's 2026 holiday hashtags lean whimsical over last year's "Ralph Lauren Christmas." Lean into pastel festive styling.</li>
     </ul>
-    <p class="src">Sources: <a href="https://www.socialpilot.co/blog/tiktok-trends">SocialPilot TikTok Trends</a> · <a href="https://www.marketingdive.com/">Marketing Dive</a></p>
+    <div class="src">Sources: <a href="https://newengen.com/insights/tiktok-trends/">New Engen TikTok Trends (Dec 2026)</a> · <a href="https://www.socialmediatoday.com/topic/tiktok/">Social Media Today – TikTok</a></div>
   </div>
 
-  <!-- PLATFORM UPDATES -->
   <div class="section bg-lavender">
-    <div class="section-title"><span class="badge">📱</span>Platform &amp; Industry Updates</div>
-    <h4>Platforms</h4>
+    <div class="section-title"><span class="badge">📱</span>Platform &amp; Algorithm Updates</div>
     <ul class="items">
-      <li><b>Instagram Stories can now be edited after posting.</b> Typo fixes no longer mean a re-upload.</li>
-      <li><b>Instagram + Amazon affiliate links:</b> creators can tag up to 30 shoppable products per Reel.</li>
-      <li><b>Meta content protection now covers Instagram</b>, alerting creators when their content is reposted. Useful for client originals.</li>
-      <li><b>Mosseri on Muse:</b> Instagram's AI agent is being pitched to social managers for ideation and trend discovery.</li>
-      <li><b>YouTube adds custom Shorts thumbnails.</b> Cover frames now matter on Shorts too.</li>
-      <li><b>Threads tests Q&amp;A in live chats</b> and teased an iPad app. <b>X</b> expands video editing, carousels and thumbnails.</li>
-      <li><b>WhatsApp adds message scheduling</b>, which is handy for client broadcast lists.</li>
-      <li><b>TikTok rolls out AI transparency labels</b> and new creator protections.</li>
+      <li><b>Threads expands Communities</b> — users can now nominate new topics to become communities, plus new discovery features. Worth scouting F&B/beauty communities for clients.</li>
+      <li><b>YouTube Shorts custom thumbnails</b> — now open to all users. Add a thumbnail step to the Shorts workflow.</li>
+      <li><b>X expands video tools</b> — new thumbnail and caption options, wider access to video creation features.</li>
+      <li><b>TikTok AI transparency updates</b> — new AI-labelling and parental controls; label AI-made visuals with TikTok's AI-generated content setting.</li>
+      <li><b>Instagram's Muse AI agent</b> — Mosseri says it can help social managers with ideation and trend discovery; now expanding to the UK.</li>
+      <li><b>LinkedIn restricts personal data access</b> — and <b>WhatsApp adds message scheduling</b>, handy for client broadcast lists.</li>
     </ul>
-    <h4>Industry news</h4>
-    <ul class="items">
-      <li><b>AI fatigue in holiday ads:</b> Coca-Cola pivoted away from AI-generated ads, and brands like Chewy and Geico are going handmade or stop-motion.</li>
-      <li><b>Paid boosting now drives creator growth.</b> Putting paid spend behind creator content is close to half the category.</li>
-      <li><b>Meta: social is a key driver of holiday discovery.</b> Social shoppers buy across more categories and self-gift more.</li>
-      <li><b>LinkedIn B2B study:</b> testimonials and peer validation sway buying decisions. Push client case studies.</li>
-      <li><b>Deals:</b> Nielsen is acquiring DoubleVerify, and Intuit sold Mailchimp to Bending Spoons.</li>
-    </ul>
-    <p class="src">Sources: <a href="https://www.socialmediatoday.com/">Social Media Today</a> · <a href="https://www.marketingdive.com/">Marketing Dive</a></p>
+    <div class="src">Source: <a href="https://www.socialmediatoday.com/">Social Media Today</a></div>
   </div>
 
-  <!-- F&B -->
   <div class="section bg-sky">
     <div class="section-title"><span class="badge">🍜</span>F&amp;B News</div>
     <ul class="items">
-      <li><b>#nobakedessert is up 40%+</b> on TikTok this month. Quick festive dessert recipes are easy wins for cafés.</li>
-      <li><b>TikTok is acting as a "Must Eat" guide.</b> Its holiday guide links food trends, local tips and restaurant picks. Optimise captions and on-screen text for search.</li>
-      <li><b>KFC x Dune "12th spice":</b> a multichannel film collab that shows the pop-culture tie-in playbook for F&amp;B.</li>
-      <li><b>Burger King's feedback campaign:</b> the brand is putting customer critiques front and centre. Honest-review content builds trust.</li>
-      <li><b>No/low drinks keep growing.</b> At one Hilton hotel, 1 in 5 cocktails ordered was a mocktail. Mocktail menus are content-worthy for the festive season.</li>
-      <li><b>PJ outdoor dining rules (MBPJ):</b> no blocking parking bays by day. Flag this to any Petaling Jaya F&amp;B clients planning alfresco shoots.</li>
+      <li><b>Social drives holiday discovery</b> — Meta says social media is a key driver for holiday discovery; Google says "deals" searches hit a five-year high around Black Friday.</li>
+      <li><b>TikTok "Must Eat" guide</b> — an in-app, community-sourced restaurant list (US for now). Signals more local-dining discovery inside TikTok, so keep geo-tagging and naming locations.</li>
+      <li><b>Food-safety sensitivity</b> — the Kuala Langat school food-poisoning case (undercooked ayam gepuk) is in the news. Avoid "raw/undercooked" gags and show your kitchen hygiene BTS.</li>
+      <li><b>Festive menus are live</b> — hotels like Sunway Resort and Ascott are pushing Christmas buffets. Café clients can answer with affordable festive drinks and gift sets.</li>
     </ul>
-    <p class="src">Sources: <a href="https://wersm.com/tiktok-holiday-inspiration-shopping-travel-guide-2026/">WeRSM – TikTok holiday guide</a> · <a href="https://www.marketingdive.com/">Marketing Dive</a> · <a href="https://stories.hilton.com/2027-trends">Hilton 2027 Trends</a> · <a href="https://www.malaymail.com/news/malaysia">Malay Mail</a></p>
+    <div class="src">Sources: <a href="https://www.socialmediatoday.com/">Social Media Today</a> · <a href="https://www.nst.com.my/news/regional/2026/12/1590602/flash-floods-disrupt-lives-across-several-selangor-areas-watch">NST</a> · <a href="https://www.pamper.my/news/lifestyle/hotel-resort/sunway-resort-hotel-christmas-2026-house-of-gifts/">Pamper.my</a></div>
   </div>
 
-  <!-- LIFESTYLE -->
   <div class="section bg-pink">
-    <div class="section-title"><span class="badge">💆</span>Lifestyle News</div>
+    <div class="section-title"><span class="badge">✨</span>Lifestyle News</div>
     <ul class="items">
-      <li><b>#beautyadventcalendar is up ~640%</b> and #stockingstufferideas ~200%. Beauty gift-set and advent unboxings are hot right now.</li>
-      <li><b>Pink and cozy Christmas aesthetics:</b> #pinkchristmas is up 210%+ and #cozychristmas 170%+. Use them as festive styling cues for salon, spa and boutique shoots.</li>
-      <li><b>Hilton 2027 "Wellness, Rewired":</b> 54% of travellers are keen on hydro wellness (saunas, cold plunges, onsen). Hotel and spa clients should spotlight their water facilities.</li>
-      <li><b>"Healthy-ish" and "solo-ish" travel:</b> 41% plan a solo trip next year. Staycation content that balances indulgence with routine will land.</li>
-      <li><b>Micro-trips are rising:</b> 21% plan more short trips. Pitch "one-night reset" packages for hotel clients.</li>
-      <li><b>Trust signal:</b> 70% of travellers trust hotel staff recommendations, versus 20% who trust AI for restaurant picks. Staff-led "concierge picks" content works.</li>
-      <li><b>CeraVe x Dune</b> takes a social-first beauty playbook global.</li>
+      <li><b>Year-end staycation push</b> — Ascott, Kimpton Naluria KL and others are running festive staycation and dining guides. Hotel clients: "city escape" Reels with packages up front.</li>
+      <li><b>Wellness hospitality is growing</b> — longevity, sound baths and recovery rituals keep popping up in 2026 hotel trend coverage. Spa and fitness angle for hotel content.</li>
+      <li><b>Beauty x fitness story</b> — triathlete-turned-beauty-queen Elyse Tan is representing Malaysia at Miss Earth 2026. Good hook for strength and beauty content.</li>
+      <li><b>#teethhealth trending</b> — dentists and hygienists sharing oral-care routines. "Expert routine" formats work for beauty and wellness clients.</li>
     </ul>
-    <p class="src">Sources: <a href="https://wersm.com/tiktok-holiday-inspiration-shopping-travel-guide-2026/">WeRSM</a> · <a href="https://stories.hilton.com/2027-trends">Hilton 2027 Trends Report</a> · <a href="https://www.marketingdive.com/">Marketing Dive</a></p>
+    <div class="src">Sources: <a href="https://www.therakyatpost.com/living/2026/11/12/ascott-malaysias-festive-staycation-dining-guide-7-ways-to-make-the-most-of-the-holiday-break/">The Rakyat Post</a> · <a href="https://www.hospitalitynet.org/explainer/4133454/wellness-tourism-trends-whats-shaping-travel-and-wellness-in-2026.html">Hospitality Net</a> · <a href="https://www.glossy.co/beauty/wellness/the-wellness-hospitality-opportunity-is-growing-plus-news/">Glossy</a> · <a href="https://newengen.com/insights/tiktok-trends/">New Engen</a></div>
   </div>
 
-  <!-- MALAYSIA -->
   <div class="section bg-coral">
     <div class="section-title"><span class="badge">🇲🇾</span>Malaysia &amp; Klang Valley</div>
     <ul class="items">
-      <li><b>Monsoon floods:</b> evacuee numbers are edging up in Selangor and Perak (899 in shelters nationwide). Keep tone sensitive and pause any flippant rain or flood content.</li>
-      <li><b>Finance Bill 2026 passed</b> with tax relief for MSMEs, which is relevant to SME clients. Amended competition laws take effect today.</li>
-      <li><b>MCMC summoned two Fly FM DJs</b> over a video linking prayers to football. This is a reminder to vet religious references in content.</li>
-      <li><b>MBPJ outdoor dining rules</b> for PJ eateries: no blocking parking bays by day.</li>
-      <li><b>KL and five states make up 73% of GDP</b>, says Anwar, as the government pushes to narrow regional gaps.</li>
-      <li><b>Trending talk:</b> an alleged SPM Maths paper leak, a dog microchipping proposal, and IRB stamp-duty refunds now open via e-Duti Setem.</li>
+      <li><b>Flash floods across Selangor</b> — Klang, Shah Alam (Sec 7, i-City, Denai Alam, Alam Budiman), Subang and Bukit Raja hit yesterday. Seven relief centres, 109 families. <b>Pause cheerful scheduled posts</b> for clients in affected areas.</li>
+      <li><b>696 pupils and teachers stranded</b> at a Shah Alam school for 6+ hours, and a viral "truck uncle" gave a stranded mum and kids a ride. Feel-good community angle if it fits a client.</li>
+      <li><b>Flood alerts coming to MySiren</b> — Klang Valley local authorities are getting access to the alert system.</li>
+      <li><b>ECRL QR-code rule</b> — passengers turned away without QR codes. Travel-related clients can do a quick explainer.</li>
+      <li><b>BTS bus spotted around Klang Valley</b> — a K-pop fan moment that's trending on SAYS.</li>
     </ul>
-    <p class="src">Source: <a href="https://www.malaymail.com/news/malaysia" style="color:#fff">Malay Mail</a></p>
+    <div class="src">Sources: <a href="https://www.nst.com.my/news/regional/2026/12/1590602/flash-floods-disrupt-lives-across-several-selangor-areas-watch">NST</a> · <a href="https://mediaselangor.com/en/2026/12/410288">Media Selangor</a> · <a href="https://says.com/my/fun/bts-bus-featuring-7-cute-faces-spotted-around-klang-valley-heres-how-to-track-it">SAYS</a></div>
   </div>
 
-  <!-- DATES -->
   <div class="section bg-cream">
-    <div class="section-title"><span class="badge">📅</span>Dates to Prep Content For</div>
+    <div class="section-title"><span class="badge">🗓️</span>Dates to Prep Content For</div>
     <div class="grid-2">
       <div>
         <h4>International</h4>
         <ul class="items">
-          <li><b>1 Dec (today):</b> World AIDS Day</li>
-          <li><b>3 Dec:</b> International Day of Persons with Disabilities</li>
-          <li><b>5 Dec:</b> International Volunteer Day and World Soil Day</li>
-          <li><b>10 Dec:</b> Human Rights Day</li>
-          <li><b>11 Dec:</b> International Mountain Day</li>
-          <li><b>18 Dec:</b> Dune release, a pop-culture tie-in window</li>
+          <li><b>3 Dec</b> — International Day of Persons with Disabilities</li>
+          <li><b>5 Dec</b> — International Volunteer Day · World Soil Day</li>
+          <li><b>10 Dec</b> — Human Rights Day</li>
+          <li><b>21 Dec</b> — World Meditation Day (wellness clients)</li>
+          <li><b>25 Dec</b> — Christmas · <b>31 Dec</b> NYE, so start planning now</li>
         </ul>
       </div>
       <div>
         <h4>Malaysia</h4>
         <ul class="items">
-          <li><b>11 Dec (Fri):</b> Sultan of Selangor's Birthday, a <b>Selangor holiday and long weekend</b> (11–13 Dec). Start planning now.</li>
-          <li><b>24 Dec:</b> Christmas Eve (Sabah holiday)</li>
-          <li><b>25 Dec (Fri):</b> Christmas Day, national holiday and long weekend</li>
-          <li><b>27 Dec:</b> Christmas holiday (Kedah)</li>
-          <li><b>1 Jan (Fri):</b> New Year's Day. Lock in NYE/NY content soon.</li>
+          <li><b>11 Dec (Fri)</b> — Sultan of Selangor's Birthday, a <b>Selangor holiday</b> and a long weekend. Brunch, staycation and weekend promos.</li>
+          <li><b>12.12 sale</b> — Shopee/Lazada mega-sale day. Prep "Go, Go, Go" style promo content.</li>
+          <li><b>22 Dec</b> — Dongzhi (Winter Solstice), tang yuan content for F&B.</li>
+          <li><b>24 Dec</b> — Christmas Eve (Sabah holiday) · <b>25 Dec</b> Christmas (national)</li>
         </ul>
       </div>
     </div>
-    <p class="src" style="margin-top:10px">Source: <a href="https://publicholidays.com.my/">PublicHolidays.com.my</a></p>
+    <div class="src">Sources: <a href="https://publicholidays.com.my/">PublicHolidays.com.my</a> · <a href="https://nationaldaycalendar.com/december-international-days/">National Day Calendar</a> · <a href="https://www.awarenessdays.com/awareness-days-calendar/category/december-awareness-days-and-weeks/">Awareness Days</a></div>
   </div>
 
-  <!-- WEATHER -->
   <div class="section bg-lavender">
-    <div class="section-title"><span class="badge">🌦️</span>Shoot Weather</div>
+    <div class="section-title"><span class="badge">🌦️</span>Weather at Shoot Locations</div>
     <ul class="items">
-      <li><b>Bangsar, KL (IKATZ shoot):</b> 32°C at midday (feels like 36°C), falling to around 28°C. <b>Isolated afternoon thunderstorms</b>, with a ~52% chance of rain.</li>
-      <li><b>Shoot tip:</b> the shoot is indoors, but grab exterior and arrival B-roll early, pack umbrellas and gear covers, and expect overcast light after 2pm.</li>
+      <li><b>Chill Up Coffee (Klang Valley)</b> — exact address not in the invite, so this is the general Klang Valley/Selangor outlook.</li>
+      <li><b>Afternoon thunderstorms likely</b> — MetMalaysia warnings for heavy rain and strong winds in KL and Selangor (Petaling, Gombak, Hulu Langat, Sepang) ran overnight into today. Typical Dec pattern: dry mornings, storms after 2–3 PM.</li>
+      <li><b>Shoot tip:</b> the 11 AM slot is the safest window. Get exterior and street shots first, then move indoors.</li>
     </ul>
-    <p class="src">Source: <a href="https://www.timeanddate.com/weather/malaysia/kuala-lumpur">timeanddate.com – Kuala Lumpur</a></p>
+    <div class="src">Sources: <a href="https://mediaselangor.com/en/2026/12/410355">Media Selangor / MetMalaysia</a> · <a href="https://www.timeanddate.com/weather/malaysia/kuala-lumpur/ext">timeanddate KL forecast</a></div>
   </div>
 
   <div class="footer">Focus on your business, let us BKreative for u ♥</div>
