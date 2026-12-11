@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BKreative Daily Briefing · Thursday 10 December 2026</title>
+<title>BKreative Daily Briefing · 11 Dec 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Jost:wght@400;500;600&family=Kalnia:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@600&family=Jost:wght@400;500&family=Baloo+2:wght@800&display=swap" rel="stylesheet">
 <style>
   :root{
     --coral:#f17166; --coral-dark:#b8453b;
@@ -28,9 +28,9 @@
   .brand{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:56px;letter-spacing:2px;line-height:1;color:var(--coral)}
   .brand .k{color:var(--yellow)}
   .tagline{font-family:'Kalnia',serif;font-weight:600;font-size:22px;margin-top:6px}
-  .subtitle{font-size:14px;color:#6d5a54;margin-top:4px}
-  .date-pill{display:inline-block;margin-top:14px;background:#fff;border-radius:999px;padding:8px 20px;font-weight:500;font-size:15px;box-shadow:0 2px 10px rgba(58,44,40,.08)}
-  .section{border-radius:18px;padding:22px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(58,44,40,.06)}
+  .subtitle{font-size:14px;opacity:.75;margin-top:4px}
+  .date-pill{display:inline-block;margin-top:14px;background:#fff;border-radius:999px;padding:8px 18px;font-weight:500;font-size:14px;box-shadow:0 2px 8px rgba(58,44,40,.08)}
+  .section{border-radius:18px;padding:22px 24px;margin-bottom:18px;box-shadow:0 2px 10px rgba(58,44,40,.06)}
   .bg-coral{background:var(--coral);color:#fff}
   .bg-yellow{background:var(--yellow)}
   .bg-lavender{background:var(--lavender)}
@@ -39,27 +39,22 @@
   .bg-cream{background:var(--cream)}
   .section-title{font-family:'Kalnia',serif;font-weight:600;font-size:21px;display:flex;align-items:center;gap:10px;margin-bottom:12px}
   .badge{width:34px;height:34px;border-radius:50%;background:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
-  .bg-yellow .section-title{color:var(--yellow-dark)}
-  .bg-lavender .section-title{color:var(--lavender-dark)}
-  .bg-sky .section-title{color:var(--sky-dark)}
-  .bg-pink .section-title{color:var(--pink-dark)}
-  .bg-cream .section-title{color:var(--cream-dark)}
   ul.items{list-style:none}
-  ul.items li{padding:9px 0;border-bottom:1.5px dashed rgba(58,44,40,.22);font-size:15px}
+  ul.items li{padding:9px 0;border-bottom:1.5px dashed rgba(58,44,40,.25);font-size:15px}
   .bg-coral ul.items li{border-bottom-color:rgba(255,255,255,.45)}
   ul.items li:last-child{border-bottom:none}
-  ul.items li b{font-weight:600}
-  .meta{font-size:13px;opacity:.85}
-  a{color:inherit}
+  ul.items li strong{font-weight:500}
+  ul.items li a{color:inherit;font-size:12px;opacity:.7}
+  .bg-yellow ul.items li strong{color:var(--yellow-dark)}
+  .bg-lavender ul.items li strong{color:var(--lavender-dark)}
+  .bg-sky ul.items li strong{color:var(--sky-dark)}
+  .bg-pink ul.items li strong{color:var(--pink-dark)}
+  .bg-cream ul.items li strong{color:var(--cream-dark)}
   .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  .grid-2 h4{font-family:'Kalnia',serif;font-weight:600;font-size:16px;margin-bottom:4px;color:var(--cream-dark)}
-  .placeholder-box{background:rgba(255,255,255,.55);border:2px dashed rgba(58,44,40,.25);border-radius:14px;padding:14px 16px;font-size:14px;margin-bottom:10px}
-  .bg-coral .placeholder-box{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.55)}
-  .sources{font-size:12px;line-height:1.7;background:rgba(255,255,255,.6);border-radius:18px;padding:16px 20px;margin-bottom:18px}
-  .sources b{font-family:'Kalnia',serif;font-weight:600;font-size:14px}
-  .sources a{color:var(--lavender-dark)}
-  .footer{text-align:center;font-size:14px;margin-top:24px;color:#6d5a54}
-  .footer span{color:var(--coral)}
+  .grid-2 h4{font-family:'Kalnia',serif;font-weight:600;font-size:16px;margin-bottom:4px}
+  .placeholder-box{background:rgba(255,255,255,.55);border:1.5px dashed rgba(58,44,40,.3);border-radius:12px;padding:14px 16px;font-size:15px}
+  .bg-coral .placeholder-box{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.6)}
+  .footer{text-align:center;font-family:'Kalnia',serif;font-weight:600;font-size:16px;margin-top:28px}
   @media (max-width:600px){.grid-2{grid-template-columns:1fr}.brand{font-size:44px}}
 </style>
 </head>
@@ -69,151 +64,102 @@
   <div class="header">
     <div class="brand">B<span class="k">K</span>REATIVE</div>
     <div class="tagline">Team Daily Briefing</div>
-    <div class="subtitle">Shoots, trends, platform news and dates to prep, all on one page</div>
-    <div class="date-pill">📅 Thursday, 10 December 2026 · 9:00 AM MYT</div>
+    <div class="subtitle">Shoots, trends and talking points for today</div>
+    <div class="date-pill">Friday, 11 December 2026 · 9:00 AM MYT</div>
   </div>
 
-  <!-- SHOOTS -->
   <div class="section bg-coral">
     <div class="section-title"><span class="badge">🎬</span>Today's Shoots</div>
-    <ul class="items">
-      <li><b>12:00 – 5:00 PM · BKreative Christmas Shoot</b><br>
-        <span class="meta">Crew: Brenda (organiser), Eva, Faith, Ain and Beatrice confirmed · Sofea hasn't replied yet · No location on the invite (Google Meet link attached)</span></li>
-      <li><b>Before the shoot: Faith's belated birthday brunch, 10:00 – 11:30 AM</b> 🎂 <span class="meta">Not a shoot, but the team's together. Good chance for a casual BTS clip for the BKreative page.</span></li>
-      <li><b>Heads-up: tomorrow is a Selangor public holiday.</b> Get today's selects and anything awaiting client approval sent before you log off.</li>
+    <div class="placeholder-box"><strong>No shoots scheduled today.</strong> It's the Sultan of Selangor's Birthday, a state holiday in Selangor.</div>
+    <ul class="items" style="margin-top:10px">
+      <li><strong>5:30 – 6:30pm · Weekly Social Girlies Catch Up</strong>: internal team catch-up, no location listed.</li>
     </ul>
   </div>
 
-  <!-- TRENDJACK -->
   <div class="section bg-yellow">
-    <div class="section-title"><span class="badge">⚡</span>Trendjack Opportunities</div>
+    <div class="section-title"><span class="badge">🔥</span>Trendjack Opportunities</div>
     <ul class="items">
-      <li><b>"Lunch in [your city]"</b>: search "lunch in KL" on TikTok, go to the first place that comes up, review it. Easy win for <b>Bread Bar, Flat 18, Chara, Bait, Cheevit Cheeva</b>, either joining in or reacting if they come up.</li>
-      <li><b>Brr basket → "hujan basket"</b>: the winter gift basket trend, Malaysian version for monsoon season (socks, Milo, instant noodles, umbrella). Works for <b>Curaprox / Purely B</b> gift sets and hotel turndown content.</li>
-      <li><b>"In this town everyone gets a sweater on Dec 3rd"</b>: still going (2M+ views on top clips). Do an office version, e.g. "at BKreative everyone gets…" or hotel staff for <b>Gurney Bay / KL Journal</b>.</li>
-      <li><b>"My moon my man" couple montage</b>: biggest December format so far (3K+ videos). Couple-friendly F&B dates and staycations.</li>
-      <li><b>Skip "Who's that?" soft launch</b>: down 77% week on week. Only use it if a menu or product launch is going up in the next couple of days.</li>
-      <li><b>2026 year-in-review season</b>: TikTok just posted its top trends of the year. Do "our 2026 in 10 seconds" recaps for key accounts now, before everyone else floods the feed.</li>
+      <li><strong>"Jingle Bell Rock" Brazil funk dance</strong>: three-person Christmas dance, 750K+ videos on the sound. Easy for F&B floor staff or hotel teams to film on a break. <a href="https://www.socialpilot.co/it/blog/tiktok-trends">SocialPilot</a></li>
+      <li><strong>"Brr basket" gift builds</strong>: building a cosy gift basket item by item, then handing it over. Swap the winter angle for a Malaysian "year-end hamper" (Curaprox, Purely B, The Bread Bar). <a href="https://www.socialpilot.co/fr/blog/tiktok-trends">SocialPilot</a></li>
+      <li><strong>#MustEatInMyCity</strong>: TikTok's own food challenge, still live. Natural fit for Chara KL, Bait Bangsar, Flat 18 and Slim Chickens. <a href="https://www.que.es/2026/12/01/trends-tiktok-diciembre-2026/">que.es</a></li>
+      <li><strong>"Wipe the lens" reveals</strong>: before/after reveal format. Empty table → full spread, bare space → event set-up (Sentul Depot). <a href="https://www.socialpilot.co/blog/tiktok-trends&">SocialPilot</a></li>
+      <li><strong>"My moon my man" couple montage</strong>: December's biggest tracked trend so far (3K+ videos). Hotel staycation couples content. <a href="https://virlo.ai/trends/2026-12">Virlo</a></li>
     </ul>
   </div>
 
-  <!-- PLATFORM UPDATES -->
   <div class="section bg-lavender">
-    <div class="section-title"><span class="badge">📱</span>Platform Updates & Industry News</div>
+    <div class="section-title"><span class="badge">📱</span>Platform & Algorithm Updates</div>
     <ul class="items">
-      <li><b>TikTok is testing comment search</b>: people may soon be able to search inside comments. Worth getting into the habit of putting keywords in pinned comments.</li>
-      <li><b>Meta's Muse AI is now in Instagram DMs</b>: Mosseri says social managers can use it to brainstorm content. Fine for first drafts, but run anything it writes past our own voice check.</li>
-      <li><b>Instagram "Theme Song" for chats</b> (iOS): small feature, not one to build content around.</li>
-      <li><b>Threads shared how it decides who sees posts</b> (Social Media Today top story this week). Worth a skim before we pitch Threads to any client.</li>
-      <li><b>LinkedIn's "Seems like AI slop" button</b> is cutting reach for generic posts. Matters for <b>EPOS, Tazte, Buddy Driver</b> B2B content: keep it specific.</li>
-      <li><b>WhatsApp is rolling out scam alerts inside chats</b>, and <b>TikTok Shop passed US$1B in early US holiday sales</b>. Pinterest also just put out its 2027 predictions.</li>
-      <li><b>Malaysia watch:</b> the government is talking about an under-16 social media ban and possible laws on social media algorithms. Nothing confirmed yet, but it's one to keep an eye on for client planning.</li>
+      <li><strong>Instagram "Your Algorithm" now in main Feed</strong>: users can edit the topics they see across Reels, Explore and Feed. Clear, specific captions matter more for being matched to the right people. <a href="https://keywordseverywhere.com/news/instagram-algorithm-updates/">Keywords Everywhere</a></li>
+      <li><strong>Instagram hashtags capped at 5</strong>: captions work as search keywords now, so write them like search terms. <a href="https://www.netinfluencer.com/?p=41837">Net Influencer</a></li>
+      <li><strong>Instagram testing "Features"</strong>: horizontal videos up to 90 mins for select creators (podcasts, vlogs). US-only test for now. <a href="https://emplifi.io/resources/blog/facebook-updates">Emplifi</a></li>
+      <li><strong>Threads growing fast</strong>: time spent per user up 20%+ year on year, per Meta's Q3 call. Worth testing for chattier clients. <a href="https://emplifi.io/resources/blog/social-media-updates">Emplifi</a></li>
+      <li><strong>Meta AI ad personalisation</strong>: Meta now uses AI chat data to personalise ads and content. Expect targeting to shift. <a href="https://keywordseverywhere.com/news/instagram-algorithm-updates/">Keywords Everywhere</a></li>
     </ul>
   </div>
 
-  <!-- F&B -->
   <div class="section bg-sky">
     <div class="section-title"><span class="badge">🍜</span>F&B News</div>
     <ul class="items">
-      <li><b>Social is now the search bar</b>: 38% of users prefer finding restaurants through social over Google (Sprout, Q2 2026). Put the area name and dish name in captions and on-screen text.</li>
-      <li><b>Less sweet, more savoury drinks</b> is the flavour trend with staying power (US Foods). Musubi and banana-flavoured desserts are also going mainstream. Could be menu-dev talking points for Chara and Flat 18.</li>
-      <li><b>Shio pan taste-test content</b> is doing well locally (TheSmartLocal tried 12 Klang Valley bakeries). <b>The Bread Bar</b> could do a "we tried our own shio pan blind" spin.</li>
-      <li><b>Christmas menus: push early-bird posts this week</b>. Many KV restaurants close dine-in early-bird around 11 Dec. Festive set reminders for <b>Slim Chickens, Bait, Chara</b> should go out by the weekend.</li>
+      <li><strong>Christmas dinner round-ups are out</strong>: SethLui has its "best Christmas dinners in KL" list up. Push festive menus now while people are still deciding. <a href="https://sethlui.com/newest-malaysia/">SethLui</a></li>
+      <li><strong>December openings season</strong>: Tatler's last 2026 openings list is live. Good moment for "new menu / new spot" content. <a href="https://www.tatlerasia.com/dining/food/new-restaurants-cafes-bars-2026?origin=module_social">Tatler Asia</a></li>
+      <li><strong>Measure visits, not just views</strong>: Toast's 2026 guide pushes orders and repeat visits as the real metric. Useful framing for F&B client reports. <a href="https://pos.toasttab.com/blog/on-the-line/restaurant-digital-marketing-trends">Toast</a></li>
+      <li><strong>Short videos under 60s drive discovery</strong>: still the strongest format for getting people through the door. <a href="https://www.tablein.com/blog/restaurant-social-media-marketing-trends">Tablein</a></li>
     </ul>
   </div>
 
-  <!-- LIFESTYLE -->
   <div class="section bg-pink">
-    <div class="section-title"><span class="badge">🧖‍♀️</span>Lifestyle News</div>
+    <div class="section-title"><span class="badge">🌿</span>Lifestyle News</div>
     <ul class="items">
-      <li><b>Hotels aren't asking guests for content</b>: 82% of marketers say UGC matters but only 31% actively ask for it (Emplifi). Easy fix for <b>Gurney Bay & KL Journal</b>: in-room QR or a reshare prompt over the festive period.</li>
-      <li><b>Most hotels post on three platforms</b> (Lighthouse survey, Sept 2026). We can use that as a benchmark when we pitch extra channels.</li>
-      <li><b>Longevity and wellness stays</b> are 2026's big hospitality theme. A "slow December" spa or sleep angle suits both hotel clients.</li>
-      <li><b>Selangor long weekend (11–13 Dec)</b>: last-minute staycation posts for <b>KL Journal</b> today or tomorrow morning. Selangor folk are off, KL folk are not.</li>
-      <li><b>Gifting season for beauty and oral care</b>: bundle content for <b>Curaprox / Purely B</b> works well with the gift basket trend above.</li>
+      <li><strong>"Calm-cations" and "hushpitality"</strong>: travellers want quieter, slower breaks. Lean into slow, ASMR-style room and pool content for Gurney Bay and KL Journal. <a href="https://www.sendible.com/insights/hotel-industry-marketing-trends">Sendible</a></li>
+      <li><strong>Hilton's 2027 trends: "The Great Rebalance"</strong>: travellers want to reset in the new year. A ready-made New Year staycation angle. <a href="https://stories.hilton.com/2027-trends">Hilton</a></li>
+      <li><strong>Social wellness</strong>: saunas, sound baths and group sessions are becoming weekly routines rather than one-off spa days. <a href="https://www.aol.com/articles/wellness-travel-trends-ll-see-221925016.html">Parade / AOL</a></li>
+      <li><strong>Hotels as everyday hangouts</strong>: hotels mixing gym, co-working and dining under one roof. Good angle for hotel F&B and lobby content. <a href="https://uk.linkedin.com/in/erilou">LinkedIn</a></li>
     </ul>
   </div>
 
-  <!-- MALAYSIA / KLANG VALLEY -->
   <div class="section bg-coral">
     <div class="section-title"><span class="badge">🇲🇾</span>Malaysia & Klang Valley</div>
     <ul class="items">
-      <li><b>Tomorrow (Fri 11 Dec) is the Sultan of Selangor's Birthday</b>: Selangor state holiday and a three-day weekend. KL and Putrajaya work as normal, so expect slower replies from Selangor-based clients.</li>
-      <li><b>More rain coming</b>: MetMalaysia says thunderstorms will keep hitting Selangor and KV until the 2nd–3rd week of December, then a drier spell from late December (El Niño).</li>
-      <li><b>MLFF toll crackdown</b>: drivers who skip the new free-flow tolls could face arrest. Relevant to <b>Buddy Driver, Trevo, Dash</b> (explainer or "your driver handles this" angle).</li>
-      <li><b>Cost of living</b>: a Shah Alam family of four needs about RM7,074 a month to cover basics (The Star). Value-meal and budget content will land.</li>
-      <li><b>Road-stunt videos going viral</b> (basikal lajak in Putra Heights, a car stunt on Jalan Sungai Besi). Road safety is a fair angle for mobility clients, but don't make it a joke.</li>
-      <li><b>Avoid as content hooks:</b> the SPM paper leak probe and the resumed MH370 search. Both are sensitive.</li>
-      <li><b>Concerts:</b> Evanescence just played KL to 17K fans, and Westlife comes in January 2027. Both are good hooks for nostalgia content.</li>
+      <li><strong>Grab driver cash-out glitch</strong>: Grab drivers couldn't cash out this week because of a banking partner issue. The drivers' association (PRGM) is demanding a fix. Handle carefully for Buddy Driver, Trevo and Dash: no gloating, but "reliable payouts" is a fair angle. <a href="https://thestar.com.my/news/nation/2026/12/09/some-drivers-affected-by-grab-cash-out-glitch">The Star</a> · <a href="https://theedgemalaysia.com/node/829115">The Edge</a></li>
+      <li><strong>Grab's #JanjiKami driver pledge</strong>: 8 promises for drivers, including same-day cash-out, launched 3 Dec. Worth knowing for mobility clients. <a href="https://www.lowyat.net/2026/410833/grab-malaysia-pledge-better-support/">Lowyat</a></li>
+      <li><strong>Selangor holiday long weekend</strong>: today to Sunday 13 Dec for Selangor. Weekend brunch and staycation posts should do well. <a href="https://says.com/my/news/long-weekends-december-2026">SAYS</a></li>
+      <li><strong>Malaysian wins at TikTok Awards SEA</strong>: three Malaysian creators won, including @ikhmaln0ur (LIVE Creator of the Year). Possible creator collab shortlist. <a href="https://www.bernama.com/en/news.php?id=2641926">Bernama</a></li>
+      <li><strong>DBKL pushing KL's walkability</strong>: new walking links between KL heritage sites. Nice "walk the city" content hook. <a href="https://berita.rtm.gov.my/2026/12/09/">RTM</a></li>
+      <li><strong>RM150m aid for postal & courier sector</strong>: relevant for EPOS and Tazte merchant audiences. <a href="https://www.nst.com.my/newssummary/1595195">NST</a></li>
     </ul>
   </div>
 
-  <!-- DATES TO PREP -->
   <div class="section bg-cream">
-    <div class="section-title"><span class="badge">🗓️</span>Dates to Prep Content For</div>
+    <div class="section-title"><span class="badge">📅</span>Dates to Prep Content For</div>
     <div class="grid-2">
       <div>
         <h4>International</h4>
         <ul class="items">
-          <li><b>10 Dec (today)</b>: Human Rights Day</li>
-          <li><b>11 Dec</b>: International Mountain Day · UNICEF's birthday</li>
-          <li><b>12 Dec</b>: Universal Health Coverage Day</li>
-          <li><b>15 Dec</b>: International Tea Day ☕ for Chara, Bread Bar and the hotels</li>
-          <li><b>22 Dec</b>: Dongzhi / winter solstice. Tangyuan content for F&B, <b>start planning</b></li>
-          <li><b>24–25 Dec</b>: Christmas · <b>31 Dec</b>: New Year's Eve</li>
+          <li><strong>12 Dec · Universal Health Coverage Day</strong>: light-touch hook for Curaprox oral health.</li>
+          <li><strong>15 Dec · International Tea Day</strong>: F&B clients with teh tarik or tea menus.</li>
+          <li><strong>18 Dec · Ugly Sweater Day</strong>: playful office content.</li>
+          <li><strong>31 Dec · New Year's Eve</strong>: countdown, staycation and party content. <strong>Start planning now.</strong> <a href="https://nationaldaycalendar.com/international/december/days?week=3">NDC</a></li>
         </ul>
       </div>
       <div>
         <h4>Malaysia</h4>
         <ul class="items">
-          <li><b>Fri 11 Dec</b>: Sultan of Selangor's Birthday (Selangor only), long weekend 11–13 Dec</li>
-          <li><b>Thu 24 Dec</b>: Christmas Eve (Sabah state holiday)</li>
-          <li><b>Fri 25 Dec</b>: Christmas Day, nationwide. Long weekend 25–27 Dec, so <b>lock festive content by 18 Dec</b></li>
-          <li><b>Fri 1 Jan 2027</b>: New Year's Day (most states). Plan year-end recap posts now</li>
+          <li><strong>Today · Sultan of Selangor's Birthday</strong>: Selangor state holiday, long weekend to 13 Dec.</li>
+          <li><strong>24 Dec · Christmas Eve</strong>: Sabah state holiday.</li>
+          <li><strong>25 Dec · Christmas Day</strong>: national holiday, long weekend 25–27 Dec. <strong>Festive content should be locked by next week.</strong></li>
+          <li><strong>1 Jan 2027 · New Year's Day</strong>: also a Friday, so another long weekend. <a href="https://www.traveloka.com/en-my/explore/tips/december-public-holiday/1003282">Traveloka</a></li>
         </ul>
       </div>
     </div>
   </div>
 
-  <!-- WEATHER -->
   <div class="section bg-lavender">
     <div class="section-title"><span class="badge">🌦️</span>Shoot Weather</div>
-    <div class="placeholder-box">No shoot locations to check today. The Christmas Shoot invite doesn't list a venue.</div>
-    <ul class="items">
-      <li><b>General Klang Valley outlook</b>: afternoon thunderstorms have hit Selangor and KL most days this month, and MetMalaysia expects that to continue into mid-December. Since the shoot runs 12–5 PM, <b>have an indoor backup and keep gear covered</b>.</li>
-    </ul>
+    <div class="placeholder-box">No shoot locations to check today.</div>
   </div>
 
-  <div class="sources">
-    <b>Sources</b><br>
-    <a href="https://www.socialpilot.co/blog/tiktok-trends">SocialPilot: TikTok trends Dec 2026</a> ·
-    <a href="https://virlo.ai/trends">Virlo: TikTok trends this week</a> ·
-    <a href="https://virlo.ai/trends/2026-12">Virlo: December 2026 trends</a> ·
-    <a href="https://www.socialmediatoday.com/topic/tiktok/">Social Media Today: TikTok</a> ·
-    <a href="https://www.socialmediatoday.com/">Social Media Today: latest</a> ·
-    <a href="https://socialbee.com/blog/instagram-updates/">SocialBee: Instagram updates</a> ·
-    <a href="https://metricool.com/instagram-news/">Metricool: Instagram news</a> ·
-    <a href="https://www.prdaily.com/?p=353729">PR Daily: LinkedIn "AI slop" button</a> ·
-    <a href="https://www.thestar.com.my/news/nation/latest/1000%3Fpgno?pgno=21">The Star: algorithm laws</a> ·
-    <a href="https://www.ewn.co.za/tag/Malaysia">EWN: Malaysia under-16 ban</a> ·
-    <a href="https://sproutsocial.com/insights/bars-restaurants-social-media-guide/">Sprout Social: restaurants</a> ·
-    <a href="https://www.usfoods.com/tools-tips-and-ideas/articles-and-publications/articles/food-fanatics-magazine/musubi-viral-flavor-forecast-with-katie-ayoub">US Foods: TikTok food trends</a> ·
-    <a href="https://thesmartlocal.my/tag/christmas-menu/">TheSmartLocal</a> ·
-    <a href="https://emplifi.io/resources/hotel-social-media-audience-growth/">Emplifi: hotel social</a> ·
-    <a href="https://www.hospitalitynet.org/news/4135787/hotel-social-media-benchmarks-2026-insights-from-a-survey-of-hospitality-professionals">Hospitality Net: hotel benchmarks</a> ·
-    <a href="https://www.costar.com/article/1573751241/ten-longevity-trends-and-their-hotel-applications-for-2026">CoStar: longevity trends</a> ·
-    <a href="https://says.com/my/news/long-weekends-december-2026">SAYS: December long weekends</a> ·
-    <a href="https://www.traveloka.com/en-my/explore/tips/december-public-holiday/1003282">Traveloka: December holidays</a> ·
-    <a href="https://www.businesstoday.com.my/2026/12/05/selangor-bracing-for-continues-thunderstorm-till-late-december-metmalaysia-warns-of-flash-floods/">Business Today: Selangor rain outlook</a> ·
-    <a href="https://www.nst.com.my/newssummary/1593472">NST: MLFF tolls</a> ·
-    <a href="https://www.thestar.com.my/news/nation/latest/1000%253fpgno=1%253fpgno=15%2523latest?pgno=21">The Star: Shah Alam cost of living</a> ·
-    <a href="https://www.malaymail.com/malaysia/article/is-there-really-a-gap-between-the-official-inflation-rate-and-reality-well">Malay Mail: viral stunts</a> ·
-    <a href="https://www.nst.com.my/newssummary/1592531">NST: Evanescence KL</a> ·
-    <a href="https://nationaldaycalendar.com/international/december/days?cols=1&week=2">National Day Calendar</a> ·
-    <a href="https://www.awarenessdays.com/awareness-days-calendar/category/december-awareness-days-and-weeks/">Awareness Days</a>
-  </div>
-
-  <div class="footer">Focus on your business, let us BKreative for u <span>♥</span></div>
+  <div class="footer">Focus on your business, let us BKreative for u ♥</div>
 </div>
 </body>
 </html>
